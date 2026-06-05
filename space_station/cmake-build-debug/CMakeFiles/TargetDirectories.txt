@@ -1,0 +1,4 @@
+C:/Users/Vladislav_Frank/CLionProjects/space_station/cmake-build-debug/CMakeFiles/space_server.dir
+C:/Users/Vladislav_Frank/CLionProjects/space_station/cmake-build-debug/CMakeFiles/space_client.dir
+C:/Users/Vladislav_Frank/CLionProjects/space_station/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Vladislav_Frank/CLionProjects/space_station/cmake-build-debug/CMakeFiles/rebuild_cache.dir

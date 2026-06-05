@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Vladislav_Frank/CLionProjects/space_station/cmake-build-debug",
+  "command": "\"D:\\Program File D\\CLion 2026.1\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\space_server.dir\\server.c.obj -c C:\\Users\\Vladislav_Frank\\CLionProjects\\space_station\\server.c",
+  "file": "C:/Users/Vladislav_Frank/CLionProjects/space_station/server.c",
+  "output": "C:/Users/Vladislav_Frank/CLionProjects/space_station/cmake-build-debug/CMakeFiles/space_server.dir/server.c.obj"
+},
+{
+  "directory": "C:/Users/Vladislav_Frank/CLionProjects/space_station/cmake-build-debug",
+  "command": "\"D:\\Program File D\\CLion 2026.1\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\space_client.dir\\client.c.obj -c C:\\Users\\Vladislav_Frank\\CLionProjects\\space_station\\client.c",
+  "file": "C:/Users/Vladislav_Frank/CLionProjects/space_station/client.c",
+  "output": "C:/Users/Vladislav_Frank/CLionProjects/space_station/cmake-build-debug/CMakeFiles/space_client.dir/client.c.obj"
+}
+]
